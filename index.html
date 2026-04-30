@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Wallet – Smart Finance, All in One Place</title>
+  <meta name="description" content="The smart wallet app. Customizable cards, no payment fees, all your cards in one place." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700;800&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+
+  <!-- ============================================
+       NAVBAR
+       ============================================ -->
+  <nav class="navbar" aria-label="Main navigation">
+    <span class="nav-logo">Wallet</span>
+    <div class="nav-actions">
+      <button class="btn-ghost">Sign up</button>
+      <button class="btn-primary">Log in</button>
+    </div>
+  </nav>
+
+  <!-- ============================================
+       HERO SECTION
+       ============================================ -->
+  <section class="hero" aria-labelledby="hero-heading">
+    <div class="hero-content">
+      <h1 class="hero-title" id="hero-heading">SaaS Landing<br>Page Template</h1>
+      <p class="hero-subtitle">This is a template Figma file, turned into code using Anima. Learn more at AnimaApp.com</p>
+      <button class="btn-yellow">Get started</button>
+    </div>
+
+    <div class="hero-visual" aria-hidden="true">
+      <div class="dashboard-preview">
+        <div class="mini-cards">
+          <!-- Monthly Plan Donut -->
+          <div class="mini-card">
+            <div class="mini-card-label">Monthly plan</div>
+            <div class="donut-chart">
+              <svg viewBox="0 0 80 80" width="80" height="80">
+                <circle cx="40" cy="40" r="30" fill="none" stroke="#2a2a3e" stroke-width="10"/>
+                <circle cx="40" cy="40" r="30" fill="none" stroke="#a78bfa" stroke-width="10"
+                  stroke-dasharray="80 188"
+                  stroke-linecap="round"/>
+                <circle cx="40" cy="40" r="30" fill="none" stroke="#e8b84b" stroke-width="10"
+                  stroke-dasharray="60 208"
+                  stroke-dashoffset="-80"
+                  stroke-linecap="round"/>
+                <circle cx="40" cy="40" r="30" fill="none" stroke="#4ade80" stroke-width="10"
+                  stroke-dasharray="48 240"
+                  stroke-dashoffset="-140"
+                  stroke-linecap="round"/>
+                <text x="40" y="44" text-anchor="middle" fill="white" font-size="10" font-family="Sora" font-weight="700">368</text>
+              </svg>
+            </div>
+          </div>
+          <!-- Spending Frequency sparkline -->
+          <div class="mini-card">
+            <div class="mini-card-label">Spending frequency</div>
+            <div class="sparkline-container">
+              <svg viewBox="0 0 120 50" preserveAspectRatio="none">
+                <polyline
+                  points="0,40 20,30 40,38 60,20 80,32 100,10 120,25"
+                  fill="none"
+                  stroke="#e8b84b"
+                  stroke-width="2.5"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"/>
+                <circle cx="100" cy="10" r="4" fill="#e8b84b"/>
+              </svg>
+            </div>
+          </div>
+        </div>
+        <!-- Weekly Plan Area Chart -->
+        <div class="weekly-card">
+          <div class="mini-card-label">Weekly plan</div>
+          <div class="area-chart">
+            <svg viewBox="0 0 280 60" preserveAspectRatio="none">
+              <defs>
+                <linearGradient id="areaGrad" x1="0" y1="0" x2="0" y2="1">
+                  <stop offset="0%" stop-color="#a78bfa" stop-opacity="0.4"/>
+                  <stop offset="100%" stop-color="#a78bfa" stop-opacity="0"/>
+                </linearGradient>
+                <linearGradient id="areaGrad2" x1="0" y1="0" x2="0" y2="1">
+                  <stop offset="0%" stop-color="#e8b84b" stop-opacity="0.4"/>
+                  <stop offset="100%" stop-color="#e8b84b" stop-opacity="0"/>
+                </linearGradient>
+              </defs>
+              <path d="M0,50 C40,50 60,30 80,25 C100,20 120,40 140,35 C160,30 200,10 240,15 C260,18 270,22 280,20 L280,60 L0,60 Z"
+                fill="url(#areaGrad2)" />
+              <path d="M0,55 C30,40 60,45 90,38 C120,30 150,48 180,42 C210,36 240,30 280,35 L280,60 L0,60 Z"
+                fill="url(#areaGrad)" />
+              <path d="M0,50 C40,50 60,30 80,25 C100,20 120,40 140,35 C160,30 200,10 240,15 C260,18 270,22 280,20"
+                fill="none" stroke="#e8b84b" stroke-width="2" stroke-linecap="round"/>
+              <path d="M0,55 C30,40 60,45 90,38 C120,30 150,48 180,42 C210,36 240,30 280,35"
+                fill="none" stroke="#a78bfa" stroke-width="2" stroke-linecap="round"/>
+            </svg>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================
+       BRANDS
+       ============================================ -->
+  <div class="section-divider"></div>
+  <section class="brands" aria-label="Trusted by leading companies">
+    <div class="brands-inner">
+      <!-- Accenture -->
+      <div class="brand-item">
+        <svg viewBox="0 0 24 24" aria-label="Accenture">
+          <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/>
+        </svg>
+        <span>accenture</span>
+      </div>
+      <!-- Apple -->
+      <div class="brand-item">
+        <svg viewBox="0 0 24 24" aria-label="Apple">
+          <path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.8-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"/>
+        </svg>
+      </div>
+      <!-- Microsoft -->
+      <div class="brand-item">
+        <svg viewBox="0 0 24 24" aria-label="Microsoft">
+          <path d="M11.4 24H0V12.6h11.4V24zM24 24H12.6V12.6H24V24zM11.4 11.4H0V0h11.4v11.4zM24 11.4H12.6V0H24v11.4z"/>
+        </svg>
+        <span>Microsoft</span>
+      </div>
+      <!-- Google -->
+      <div class="brand-item">
+        <svg viewBox="0 0 24 24" aria-label="Google">
+          <path d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z" fill="#4285F4"/>
+          <path d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z" fill="#34A853"/>
+          <path d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l2.85-2.22.81-.62z" fill="#FBBC05"/>
+          <path d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z" fill="#EA4335"/>
+        </svg>
+        <span>Google</span>
+      </div>
+      <!-- BearingPoint -->
+      <div class="brand-item">
+        <svg viewBox="0 0 24 24" aria-label="BearingPoint">
+          <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 14.5v-9l6 4.5-6 4.5z"/>
+        </svg>
+        <span>BearingPoint.</span>
+      </div>
+    </div>
+  </section>
+  <div class="section-divider"></div>
+
+  <!-- ============================================
+       APP DEMO
+       ============================================ -->
+  <div class="reveal">
+    <div class="app-demo" aria-label="Wallet app dashboard preview">
+      <div class="app-demo-inner">
+        <!-- App Header -->
+        <div class="app-header">
+          <span class="app-header-logo">Wallet</span>
+          <div style="flex:1; margin: 0 16px; background:#2a2a3e; height:28px; border-radius:6px; padding: 0 10px; display:flex; align-items:center;">
+            <span style="font-size:11px; color:#6b7280;">🔍 Search activity</span>
+          </div>
+          <div class="app-header-icons">
+            <span class="dot-red"></span>
+            <span class="dot-yellow"></span>
+            <span class="dot-green"></span>
+            <div style="width:28px;height:28px;border-radius:50%;background:linear-gradient(135deg,#a78bfa,#8b5cf6);margin-left:8px;display:flex;align-items:center;justify-content:center;font-size:13px;">👤</div>
+          </div>
+        </div>
+
+        <!-- App Layout -->
+        <div class="app-layout">
+          <!-- Sidebar -->
+          <nav class="app-sidebar" aria-label="App navigation">
+            <a href="#" class="active">Dashboard</a>
+            <a href="#">My goals</a>
+            <a href="#">Transactions</a>
+            <a href="#">Budget</a>
+          </nav>
+
+          <!-- App Content -->
+          <main class="app-content">
+            <div class="app-greeting">Hello Johnny 👋</div>
+            <div class="app-greeting-sub">Here is your report overview</div>
+
+            <!-- Stats Row -->
+            <div class="app-stats">
+              <div class="stat-card">
+                <div class="stat-label">My Balance</div>
+                <div class="stat-value balance-value">121€</div>
+              </div>
+              <div class="stat-card">
+                <div class="stat-label">Income</div>
+                <div class="stat-value" style="color:#4ade80;">+64€</div>
+                <div class="stat-change up">▲ +12%</div>
+              </div>
+              <div class="stat-card">
+                <div class="stat-label">Expenses</div>
+                <div class="stat-value" style="color:#f87171;">-33€</div>
+                <div class="stat-change down">▼ -8%</div>
+              </div>
+            </div>
+
+            <!-- Charts Row -->
+            <div class="app-charts">
+              <!-- Monthly Donut -->
+              <div class="chart-card">
+                <div class="chart-title">Monthly plan</div>
+                <div class="donut-wrap">
+                  <svg viewBox="0 0 80 80" width="80" height="80" style="transform:rotate(-90deg)">
+                    <circle cx="40" cy="40" r="28" fill="none" stroke="#2a2a3e" stroke-width="8"/>
+                    <circle cx="40" cy="40" r="28" fill="none" stroke="#a78bfa" stroke-width="8"
+                      class="donut-ring"
+                      data-target="88" data-total="176"
+                      stroke-dasharray="88 176"
+                      stroke-linecap="round"
+                      style="transition: stroke-dasharray 1.2s ease;"/>
+                    <circle cx="40" cy="40" r="28" fill="none" stroke="#e8b84b" stroke-width="8"
+                      stroke-dasharray="50 176"
+                      stroke-dashoffset="-88"
+                      stroke-linecap="round"/>
+                    <circle cx="40" cy="40" r="28" fill="none" stroke="#4ade80" stroke-width="8"
+                      stroke-dasharray="38 176"
+                      stroke-dashoffset="-138"
+                      stroke-linecap="round"/>
+                  </svg>
+                </div>
+                <div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:6px;">
+                  <span style="font-size:10px;color:#a78bfa;">● Rent</span>
+                  <span style="font-size:10px;color:#e8b84b;">● Food</span>
+                  <span style="font-size:10px;color:#4ade80;">● Other</span>
+                </div>
+              </div>
+              <!-- Frequency sparkline -->
+              <div class="chart-card">
+                <div class="chart-title">Spending frequency</div>
+                <div class="freq-chart">
+                  <svg viewBox="0 0 160 60" preserveAspectRatio="none">
+                    <defs>
+                      <linearGradient id="freqGrad" x1="0" y1="0" x2="0" y2="1">
+                        <stop offset="0%" stop-color="#e8b84b" stop-opacity="0.3"/>
+                        <stop offset="100%" stop-color="#e8b84b" stop-opacity="0"/>
+                      </linearGradient>
+                    </defs>
+                    <path d="M0,40 C20,35 30,50 50,30 C70,10 90,45 110,25 C130,5 145,35 160,20 L160,60 L0,60 Z" fill="url(#freqGrad)"/>
+                    <path d="M0,40 C20,35 30,50 50,30 C70,10 90,45 110,25 C130,5 145,35 160,20"
+                      fill="none" stroke="#e8b84b" stroke-width="2" stroke-linecap="round"/>
+                    <!-- day labels -->
+                    <text x="0" y="58" fill="#6b7280" font-size="7" font-family="DM Sans">MON</text>
+                    <text x="26" y="58" fill="#6b7280" font-size="7" font-family="DM Sans">TUE</text>
+                    <text x="52" y="58" fill="#6b7280" font-size="7" font-family="DM Sans">WED</text>
+                    <text x="78" y="58" fill="#e8b84b" font-size="7" font-family="DM Sans" font-weight="700">THU</text>
+                    <text x="106" y="58" fill="#6b7280" font-size="7" font-family="DM Sans">FRI</text>
+                    <text x="132" y="58" fill="#6b7280" font-size="7" font-family="DM Sans">SAT</text>
+                  </svg>
+                </div>
+              </div>
+            </div>
+          </main>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ============================================
+       FEATURES
+       ============================================ -->
+  <section class="features" aria-labelledby="features-heading">
+    <h2 class="sr-only" id="features-heading">Features</h2>
+    <div class="features-grid">
+      <div class="feature-item fade-in-up reveal">
+        <div class="feature-icon feature-icon-card" aria-hidden="true">
+          <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="2" y="5" width="20" height="14" rx="3"/>
+            <line x1="2" y1="10" x2="22" y2="10"/>
+          </svg>
+        </div>
+        <h3 class="feature-name">Customizable card</h3>
+        <p class="feature-desc">Custom your own card for your exact incomes and expenses needs.</p>
+      </div>
+      <div class="feature-item fade-in-up reveal">
+        <div class="feature-icon feature-icon-money" aria-hidden="true">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <line x1="12" y1="1" x2="12" y2="23"/>
+            <path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/>
+          </svg>
+        </div>
+        <h3 class="feature-name">No payment fee</h3>
+        <p class="feature-desc">Transfer your payment all over the world with no payment fee.</p>
+      </div>
+      <div class="feature-item fade-in-up reveal">
+        <div class="feature-icon feature-icon-wallet" aria-hidden="true">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M21 12V7H5a2 2 0 0 1 0-4h14v4"/>
+            <path d="M3 5v14a2 2 0 0 0 2 2h16v-5"/>
+            <path d="M18 12a2 2 0 0 0 0 4h4v-4z"/>
+          </svg>
+        </div>
+        <h3 class="feature-name">All in one place</h3>
+        <p class="feature-desc">The right place to keep your credit and debit cards, boarding passes & more.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================
+       TESTIMONIAL
+       ============================================ -->
+  <section class="testimonial reveal" aria-labelledby="testimonial-heading">
+    <h2 class="sr-only" id="testimonial-heading">Customer testimonial</h2>
+    <blockquote>
+      <p class="testimonial-text">
+        "Wallet is a great product! All of my most important information is there – credit cards, transit cards, boarding passes, tickets, and more. And I don't need to worry because it's all in one place! thanks!"
+      </p>
+      <footer class="testimonial-author">
+        <div class="author-avatar" aria-hidden="true">
+          <img src="https://i.pinimg.com/736x/a5/7f/f2/a57ff20abe59919519594e560caeff2a.jpg" alt="Johnny Owens" width="48" height="48" style="width:100%;height:100%;object-fit:cover;border-radius:50%;" />
+        </div>
+        <div>
+          <div class="author-name">Johnny Owens</div>
+          <div class="author-stars" aria-label="5 star rating">★★★★★</div>
+        </div>
+      </footer>
+    </blockquote>
+  </section>
+
+  <!-- ============================================
+       CTA / QUESTIONS SECTION
+       ============================================ -->
+  <section class="cta reveal" aria-labelledby="cta-heading">
+    <div class="cta-content">
+      <h2 class="cta-title" id="cta-heading">Questions?<br>Let's talk</h2>
+      <p class="cta-subtitle">Contact us through our 24/7 live chat.<br>We're always happy to help!</p>
+      <button class="btn-yellow">Get started</button>
+    </div>
+    <div class="cta-visual" aria-hidden="true">
+      <div class="card-mockup">
+        <div class="card-chip">
+          <div class="chip-dot"></div>
+          <div class="chip-dot"></div>
+        </div>
+        <div class="card-label" style="font-size:10px;color:#6b7280;margin-bottom:2px;">W.</div>
+        <div class="card-label" style="font-size:10px;color:#6b7280;margin-bottom:12px;">W.</div>
+        <div class="card-name">Primary Card</div>
+        <div class="card-badge">✦</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================
+       FOOTER
+       ============================================ -->
+  <footer class="footer" aria-label="Site footer">
+    <div class="footer-logo">Wallet</div>
+    <div class="footer-links">
+      <span style="font-size:12px; color:#6b7280;">© Wallet 2022</span>
+      <a href="#">Privacy policy</a>
+      <a href="#">Cookies policy</a>
+      <a href="#">Terms of use</a>
+    </div>
+    <div class="footer-newsletter">
+      <span class="footer-newsletter-label">Updates right to your Inbox</span>
+      <div class="newsletter-input-wrap">
+        <label for="newsletter-email" class="sr-only">Email Address</label>
+        <input
+          type="email"
+          id="newsletter-email"
+          class="newsletter-input"
+          placeholder="Email Address"
+          autocomplete="email"
+        />
+        <button class="btn-send" type="button">Send</button>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Screen reader utility class -->
+  <style>.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0;}</style>
+
+  <script src="js/main.js" defer></script>
+</body>
+</html>
